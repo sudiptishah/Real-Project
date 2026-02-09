@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glow Beauty Nepal</title>
+
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">Glow <span>Beauty Nepal</span></div>
+
+  <!-- Hamburger -->
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+  <!-- Menu -->
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#">Home</a></li>
+    <li><a href="#products" onclick="toggleMenu()">Products</a></li>
+    <li><a href="#about" onclick="toggleMenu()">About</a></li>
+    <li><a href="#footer" onclick="toggleMenu()">Contact</a></li>
+    <li><a href="#">🛒 Cart (<span id="cart-count">0</span>)</a></li>
+  </ul>
+</nav>
+
+
+<!-- HERO -->
+<header class="hero">
+  <h1>Enhance Your Natural Beauty</h1>
+  <p>Premium cosmetic products made for confidence & glow</p>
+  <a href="#products" class="btn">Shop Now</a>
+</header>
+
+<!-- PRODUCTS -->
+<section id="products">
+<h2 class="section-title">Our Top Products</h2>
+
+<div class="product-container">
+
+<div class="product">
+<a href="product1.html">
+<img src="https://i.pinimg.com/736x/8b/ba/96/8bba96bb15c1a608199781dc8c1f19cb.jpg">
+</a>
+<h3>Liquid Foundation</h3>
+<p>Rs. 2200</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+<a href="product2.html">
+<img src="https://i.pinimg.com/736x/17/5a/60/175a60d6a5547854238e801a1b82d93e.jpg">
+</a>
+<h3>Matte Lipstick</h3>
+<p>Rs. 1500</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+<a href="product3.html">
+<img src="https://i.pinimg.com/1200x/25/c3/fa/25c3fa03659fefed01dd215f48901068.jpg">
+</a>
+<h3>Volume Mascara</h3>
+<p>Rs. 1800</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+<a href="product4.html">
+<img src="https://i.pinimg.com/736x/74/a0/26/74a0260b8c6a41b4030b0ef12c430fba.jpg">
+</a>
+<h3>Vitamin C Serum</h3>
+<p>Rs. 2500</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+<a href="product5.html">
+<img src="https://i.pinimg.com/736x/6b/19/5b/6b195b1b8ad2210e94cf1937d07e1002.jpg">
+</a>
+<h3>Blush Palette</h3>
+<p>Rs. 1700</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2 class="section-title">About Glow Beauty Nepal</h2>
+<p class="about-text">
+Glow Beauty Nepal delivers high-quality cosmetics across Nepal.
+Our mission is to empower confidence through beauty and skincare.
+</p>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+<h3>Contact Us</h3>
+<p>Kathmandu, Nepal</p>
+<p>Email: glowbeauty@gmail.com</p>
+<p>Phone: +977-98XXXXXXXX</p>
+<p>© 2026 Glow Beauty Nepal</p>
+</footer>
+
+</body>
+</html>
