@@ -1,12 +1,18 @@
-let cart = 0;
+function showPage(page){
 
-function addToCart(){
-cart++;
-document.getElementById("cart-count").innerText = cart;
-alert("Item added to cart 🛒");
+let page1 = document.querySelectorAll(".page1");
+let page2 = document.querySelectorAll(".page2");
+
+if(page==1){
+page1.forEach(p=>p.style.display="block");
+page2.forEach(p=>p.style.display="none");
+}
+else{
+page1.forEach(p=>p.style.display="none");
+page2.forEach(p=>p.style.display="block");
+}
 }
 
-function toggleMenu(){
-let menu = document.getElementById("navLinks");
-menu.classList.toggle("show");
+window.onload = function(){
+showPage(1);
 }
