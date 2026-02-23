@@ -1,19 +1,64 @@
 body{
 font-family:Arial;
-background:#fff5f7;
+background:#dbedf9;
 }
 
-/* Hero */
-.hero{
-height:80vh;
-display:flex;
-flex-direction:column;
-justify-content:center;
-align-items:center;
-background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
-url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9");
-background-size:cover;
+
+
+/* Navbar Background */
+.navbar {
+  background-color: #1d5f83; /* soft light pink */
 }
+
+
+#main-header h1,
+#main-header p,
+#main-header a {
+  position: relative;
+  z-index: 2; /* above video */
+  text-align: center;
+  color: white;
+  margin: 10px 0;
+}
+
+/* Button style */
+.btn {
+  background-color:  #1d5f83;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+.btn :hover {
+  background-color: #5d707a; ;
+  color: white;
+}
+
+header {
+  position: relative; 
+  height: 100vh;
+  overflow: hidden;
+  display: grid;
+  place-items: center; 
+  text-align: center;
+  color: white;
+}
+
+/* VIDEO BACKGROUND */
+header video {
+  position: absolute; /* makes video background */
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* fills without stretching */
+  z-index: -1; /* behind text */
+  opacity: 0.8;
+}
+
+
+/* Hero */
+
 
 /* Pink button */
 .btn-pink{
@@ -30,9 +75,9 @@ border-radius:15px;
 box-shadow:0 4px 15px rgba(0,0,0,0.1);
 transition:.3s;
 }
-.product-card:hover{
+ .product-card:hover{
 transform:scale(1.05);
-}
+} 
 /* PRODUCT CARD FIX SAME SIZE */
 .product-card{
 height:100%;
@@ -60,4 +105,9 @@ display:flex;
 flex-direction:column;
 justify-content:space-between;
 height:150px;
+}
+/* page 2 */
+
+.footer{
+    background-color:  #1d5f83;
 }
